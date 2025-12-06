@@ -1,0 +1,867 @@
+{
+  "search_query": "Doctors in Firebaugh, California",
+  "search_date": "2025-12-05T18:08:13.032Z",
+  "total_results": 9,
+  "results": [
+    {
+      "place_id": "ChIJG7YTjJXrk4ARbDX3Pb2wW2I",
+      "id": "ChIJG7YTjJXrk4ARbDX3Pb2wW2I",
+      "name": "Family Health Centers Firebaugh",
+      "address": "992 O St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.8599179,
+        "longitude": -120.45818719999998
+      },
+      "rating": 5,
+      "user_ratings_total": 12,
+      "phone": "(559) 659-3011",
+      "website": "https://familyhealthcenters.net/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJY3LskJXrk4AR7u_iTmjaLOk",
+      "id": "ChIJY3LskJXrk4AR7u_iTmjaLOk",
+      "name": "Valley Health Team - Firebaugh Community Health Center",
+      "address": "689 N St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.8627269,
+        "longitude": -120.46173100000001
+      },
+      "rating": 3.5,
+      "user_ratings_total": 15,
+      "phone": "(559) 659-3037",
+      "website": "http://www.vht.org/",
+      "types": [
+        "dental_clinic",
+        "hospital",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 7:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: 8:00 AM – 12:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJsxJMe5brk4ARuThbwWSjIXE",
+      "id": "ChIJsxJMe5brk4ARuThbwWSjIXE",
+      "name": "Westside Medical Group",
+      "address": "1107 O St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.858867599999996,
+        "longitude": -120.4561386
+      },
+      "rating": 3.2,
+      "user_ratings_total": 11,
+      "phone": "(559) 659-9000",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJb3PskJXrk4ARp_vnOuJ_S4E",
+      "id": "ChIJb3PskJXrk4ARp_vnOuJ_S4E",
+      "name": "Dr. Satnam S. Bangar",
+      "address": "927 O St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.860718,
+        "longitude": -120.45783999999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(559) 659-3037",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJY3LskJXrk4ARMLDRV5Fsdxs",
+      "id": "ChIJY3LskJXrk4ARMLDRV5Fsdxs",
+      "name": "Sablan Medical Clinic",
+      "address": "927 O St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.860718,
+        "longitude": -120.45783999999999
+      },
+      "rating": 2.9,
+      "user_ratings_total": 7,
+      "phone": "(559) 659-3037",
+      "website": "https://vht.org/sablan-health-center/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJYVMSjJXrk4ARg7dR7Je5ajY",
+      "id": "ChIJYVMSjJXrk4ARg7dR7Je5ajY",
+      "name": "Kaleka Virender S MD",
+      "address": "944 O St B, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.8602373,
+        "longitude": -120.4585681
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(559) 659-3011",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJ6feGhpXrk4ARGAzovSspprE",
+      "id": "ChIJ6feGhpXrk4ARGAzovSspprE",
+      "name": "STAR SHINE DENTAL PRACTICE",
+      "address": "910 O St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.8606185,
+        "longitude": -120.45860289999999
+      },
+      "rating": 5,
+      "user_ratings_total": 153,
+      "phone": "(559) 659-1491",
+      "website": "http://starshinedentalcare.com/?utm_source=gmb&utm_medium=referral",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:30 PM",
+          "Tuesday: 8:30 AM – 5:30 PM",
+          "Wednesday: 8:30 AM – 5:30 PM",
+          "Thursday: 8:30 AM – 5:30 PM",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-08T16:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJTzLDjJnrk4ARVSFJGysynnU",
+      "id": "ChIJTzLDjJnrk4ARVSFJGysynnU",
+      "name": "Dollar General",
+      "address": "1500 N St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.8537598,
+        "longitude": -120.4538556
+      },
+      "rating": 4.3,
+      "user_ratings_total": 156,
+      "phone": "(559) 407-5005",
+      "website": "https://www.dollargeneral.com/store-directory/ca/firebaugh/17879",
+      "types": [
+        "gift_shop",
+        "convenience_store",
+        "drugstore",
+        "market",
+        "discount_store",
+        "grocery_store",
+        "health",
+        "point_of_interest",
+        "food_store",
+        "food",
+        "store",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 10:00 PM",
+          "Tuesday: 8:00 AM – 10:00 PM",
+          "Wednesday: 8:00 AM – 10:00 PM",
+          "Thursday: 8:00 AM – 10:00 PM",
+          "Friday: 8:00 AM – 10:00 PM",
+          "Saturday: 8:00 AM – 10:00 PM",
+          "Sunday: 8:00 AM – 10:00 PM"
+        ],
+        "nextCloseTime": "2025-12-06T06:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJq6p6mpXrk4ARGVVtMGU0NNs",
+      "id": "ChIJq6p6mpXrk4ARGVVtMGU0NNs",
+      "name": "Maritess Fuentes",
+      "address": "927 O St, Firebaugh, CA 93622, USA",
+      "location": {
+        "latitude": 36.860840599999996,
+        "longitude": -120.4578609
+      },
+      "phone": "(559) 659-3037",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    }
+  ]
+}

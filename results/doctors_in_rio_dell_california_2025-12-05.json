@@ -1,0 +1,562 @@
+{
+  "search_query": "Doctors in Rio Dell, California",
+  "search_date": "2025-12-05T19:26:08.983Z",
+  "total_results": 5,
+  "results": [
+    {
+      "place_id": "ChIJs-ah1hZt1FQRPjxc537KRMA",
+      "id": "ChIJs-ah1hZt1FQRPjxc537KRMA",
+      "name": "Frank B. Fisher MD",
+      "address": "129 Wildwood Ave, Rio Dell, CA 95562, USA",
+      "location": {
+        "latitude": 40.4935379,
+        "longitude": -124.10247929999998
+      },
+      "rating": 5,
+      "user_ratings_total": 9,
+      "phone": "(707) 764-3139",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 4:00 PM",
+          "Tuesday: 10:00 AM – 4:00 PM",
+          "Wednesday: 10:00 AM – 4:00 PM",
+          "Thursday: 10:00 AM – 4:00 PM",
+          "Friday: 10:00 AM – 4:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJs-ah1hZt1FQRCFubiT6yiWE",
+      "id": "ChIJs-ah1hZt1FQRCFubiT6yiWE",
+      "name": "Eel Valley Rural Health Clinic",
+      "address": "129 Wildwood Ave # E, Rio Dell, CA 95562, USA",
+      "location": {
+        "latitude": 40.493569799999996,
+        "longitude": -124.10212729999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(707) 764-3139",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ7cjrBDlt1FQRs8NL_L3QFzU",
+      "id": "ChIJ7cjrBDlt1FQRs8NL_L3QFzU",
+      "name": "Adrian Dumitrescu, DDS Inc.",
+      "address": "920 Rio Dell Ave, Rio Dell, CA 95562, USA",
+      "location": {
+        "latitude": 40.5026437,
+        "longitude": -124.1076071
+      },
+      "rating": 4.7,
+      "user_ratings_total": 13,
+      "phone": "(707) 764-3653",
+      "website": "https://www.facebook.com/DrAdrianDDS/",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 4:30 PM",
+          "Tuesday: 8:30 AM – 4:30 PM",
+          "Wednesday: 8:30 AM – 4:30 PM",
+          "Thursday: 8:30 AM – 4:30 PM",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-08T16:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ298qlupt1FQRh4SlLSyqH28",
+      "id": "ChIJ298qlupt1FQRh4SlLSyqH28",
+      "name": "Redwood Occupational Care",
+      "address": "129 Wildwood Ave # E, Rio Dell, CA 95562, USA",
+      "location": {
+        "latitude": 40.493569799999996,
+        "longitude": -124.10212729999999
+      },
+      "phone": "(707) 370-3028",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJdauhLTht1FQRWpaKvaBswY0",
+      "id": "ChIJdauhLTht1FQRWpaKvaBswY0",
+      "name": "Dr. Michael J. Shin, DDS",
+      "address": "10 Belleview Ave, Rio Dell, CA 95562, USA",
+      "location": {
+        "latitude": 40.504597499999996,
+        "longitude": -124.10926760000001
+      },
+      "rating": 4.5,
+      "user_ratings_total": 8,
+      "phone": "(707) 764-5164",
+      "website": "https://drshindds.com/",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:00 PM",
+          "Tuesday: 8:30 AM – 5:00 PM",
+          "Wednesday: 8:30 AM – 5:00 PM",
+          "Thursday: 8:30 AM – 5:00 PM",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-08T16:30:00Z"
+      }
+    }
+  ]
+}

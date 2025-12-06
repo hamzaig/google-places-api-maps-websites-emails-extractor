@@ -1,0 +1,7156 @@
+{
+  "search_query": "Doctors in South San Francisco, California",
+  "search_date": "2025-12-05T19:51:49.698Z",
+  "total_results": 60,
+  "results": [
+    {
+      "place_id": "ChIJ36uXAKd5j4ARTSWLc-Afaqg",
+      "id": "ChIJ36uXAKd5j4ARTSWLc-Afaqg",
+      "name": "South San Francisco Clinic",
+      "address": "306 Spruce Ave, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.656591999999996,
+        "longitude": -122.41571179999998
+      },
+      "rating": 2,
+      "user_ratings_total": 32,
+      "phone": "(650) 877-7070",
+      "website": "http://www.sanmateomedicalcenter.org/content/SouthSanFranciscoClinic.htm",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 15,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 15,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 15,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 15,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 15,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:15 AM – 4:45 PM",
+          "Tuesday: 8:15 AM – 4:45 PM",
+          "Wednesday: 8:15 AM – 4:45 PM",
+          "Thursday: 8:15 AM – 4:45 PM",
+          "Friday: 8:15 AM – 4:45 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:45:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ_fZFEnt5j4ARZvfXfYgrHkI",
+      "id": "ChIJ_fZFEnt5j4ARZvfXfYgrHkI",
+      "name": "Kaiser Permanente South San Francisco Medical Center",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.659693399999995,
+        "longitude": -122.43963559999999
+      },
+      "rating": 4.5,
+      "user_ratings_total": 820,
+      "phone": "(650) 742-2000",
+      "website": "https://healthy.kaiserpermanente.org/northern-california/facilities/South-San-Francisco-Medical-Center-100319",
+      "types": [
+        "hospital",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJPcWbJ8d5j4AROSdYjC8oKYs",
+      "id": "ChIJPcWbJ8d5j4AROSdYjC8oKYs",
+      "name": "Livewell Medical Clinic, Inc.",
+      "address": "343 El Camino Real Suite 1, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6444411,
+        "longitude": -122.42706279999999
+      },
+      "rating": 4,
+      "user_ratings_total": 21,
+      "phone": "(650) 873-3338",
+      "website": "http://www.livewellmedicalclinic.com/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:30 AM – 5:30 PM",
+          "Tuesday: 9:30 AM – 5:30 PM",
+          "Wednesday: 9:30 AM – 5:30 PM",
+          "Thursday: 9:30 AM – 5:30 PM",
+          "Friday: 9:30 AM – 5:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJrdW0va95j4ARWDaY6QtPOEg",
+      "id": "ChIJrdW0va95j4ARWDaY6QtPOEg",
+      "name": "Concentra Urgent Care",
+      "address": "3 S Linden Ave, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6518461,
+        "longitude": -122.40984139999999
+      },
+      "rating": 3.8,
+      "user_ratings_total": 1025,
+      "phone": "(650) 238-1500",
+      "website": "http://www.concentra.com/?utm_source=Yext&utm_medium=Organic&utm_campaign=Homepage%20Link",
+      "types": [
+        "physiotherapist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 8:00 PM",
+          "Tuesday: 8:00 AM – 8:00 PM",
+          "Wednesday: 8:00 AM – 8:00 PM",
+          "Thursday: 8:00 AM – 8:00 PM",
+          "Friday: 8:00 AM – 8:00 PM",
+          "Saturday: 10:00 AM – 2:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T04:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJN7hymkF-j4ARHsrui43abjo",
+      "id": "ChIJN7hymkF-j4ARHsrui43abjo",
+      "name": "Robert C. Vazquez, M.D.",
+      "address": "350 Rhode Island St #200, San Francisco, CA 94103, USA",
+      "location": {
+        "latitude": 37.765779699999996,
+        "longitude": -122.4031289
+      },
+      "rating": 4.9,
+      "user_ratings_total": 86,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-robert-c-vazquez?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJswJh_aZ5j4ARAxmo68gS0fM",
+      "id": "ChIJswJh_aZ5j4ARAxmo68gS0fM",
+      "name": "Dr. Leland M. Luna, MD",
+      "address": "161 S Spruce Ave, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6490748,
+        "longitude": -122.4180829
+      },
+      "rating": 4.1,
+      "user_ratings_total": 9,
+      "phone": "(650) 871-5858",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 9:00 AM – 5:00 PM",
+          "Wednesday: 9:00 AM – 12:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJgQc3jcd9j4ARUlGweTtEu44",
+      "id": "ChIJgQc3jcd9j4ARUlGweTtEu44",
+      "name": "Parkside Family Medical Group",
+      "address": "2325 Ocean Ave #1, San Francisco, CA 94127, USA",
+      "location": {
+        "latitude": 37.72947620000001,
+        "longitude": -122.4688159
+      },
+      "rating": 4.5,
+      "user_ratings_total": 88,
+      "phone": "(415) 452-2000",
+      "website": "http://www.parksidemedical.com/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 1:00 – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 12:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T20:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJJ_FzijJ_j4ARzRaGxjd_V0I",
+      "id": "ChIJJ_FzijJ_j4ARzRaGxjd_V0I",
+      "name": "Prosalud Family Medicine",
+      "address": "2480 Mission St Suite 221, San Francisco, CA 94110, USA",
+      "location": {
+        "latitude": 37.7574432,
+        "longitude": -122.4193841
+      },
+      "rating": 4.6,
+      "user_ratings_total": 150,
+      "phone": "(628) 223-5395",
+      "website": "https://www.prosaludfamilymedicine.com/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 6:00 PM",
+          "Tuesday: 8:00 AM – 6:00 PM",
+          "Wednesday: 8:00 AM – 6:00 PM",
+          "Thursday: 8:00 AM – 6:00 PM",
+          "Friday: 8:00 AM – 6:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJqRhcpY6AhYARwrbXz-W5HKI",
+      "id": "ChIJqRhcpY6AhYARwrbXz-W5HKI",
+      "name": "My Doctor Medical Group",
+      "address": "450 Sutter St #840, San Francisco, CA 94108, USA",
+      "location": {
+        "latitude": 37.7896952,
+        "longitude": -122.4078356
+      },
+      "rating": 4.8,
+      "user_ratings_total": 164,
+      "phone": "(415) 963-4431",
+      "website": "https://mydoctorsf.com/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 9:00 AM – 5:00 PM",
+          "Wednesday: 9:00 AM – 5:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJq66tk-c5hIARAr9g6gMkUNE",
+      "id": "ChIJq66tk-c5hIARAr9g6gMkUNE",
+      "name": "Johnathan Q Nguyen, M.D.",
+      "address": "899 Valencia St, San Francisco, CA 94110, USA",
+      "location": {
+        "latitude": 37.7587508,
+        "longitude": -122.4209777
+      },
+      "rating": 4.8,
+      "user_ratings_total": 127,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-johnathan-q-nguyen?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJt8_YEGnHyIkRXqV7x2VDJl4",
+      "id": "ChIJt8_YEGnHyIkRXqV7x2VDJl4",
+      "name": "Landmark Health",
+      "address": "395 Oyster Point Blvd STE 512, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6676844,
+        "longitude": -122.3830972
+      },
+      "rating": 4.9,
+      "user_ratings_total": 94,
+      "phone": "(650) 826-2945",
+      "website": "https://www.landmarkhealth.org/service-area/california/",
+      "types": [
+        "hospital",
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJy-0zEkh_j4ARlF7rR0wzu7o",
+      "id": "ChIJy-0zEkh_j4ARlF7rR0wzu7o",
+      "name": "Stacy Akazawa, M.D.",
+      "address": "899 Valencia St Floor 1, San Francisco, CA 94110, USA",
+      "location": {
+        "latitude": 37.758736999999996,
+        "longitude": -122.42110969999999
+      },
+      "rating": 4.9,
+      "user_ratings_total": 64,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-stacy-akazawa?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJZTtuFPx-j4ARD-qX0mW3L5k",
+      "id": "ChIJZTtuFPx-j4ARD-qX0mW3L5k",
+      "name": "Silver Avenue Family Health Center",
+      "address": "1525 Silver Ave, San Francisco, CA 94134, USA",
+      "location": {
+        "latitude": 37.7323999,
+        "longitude": -122.4064432
+      },
+      "rating": 3.3,
+      "user_ratings_total": 24,
+      "phone": "(415) 657-1700",
+      "website": "http://www.sf.gov/location/silver-avenue-family-health-center",
+      "types": [
+        "hospital",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 12:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJdXouGsd5j4AREiJuNpYyvJk",
+      "id": "ChIJdXouGsd5j4AREiJuNpYyvJk",
+      "name": "Osmena Maria MD",
+      "address": "343 El Camino Real Suite 1, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6444615,
+        "longitude": -122.4270195
+      },
+      "rating": 4.9,
+      "user_ratings_total": 7,
+      "phone": "(650) 873-3338",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-maria-l-osmena",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:30 AM – 6:30 PM",
+          "Tuesday: 9:30 AM – 6:30 PM",
+          "Wednesday: 9:30 AM – 6:30 PM",
+          "Thursday: 9:30 AM – 6:30 PM",
+          "Friday: 9:30 AM – 6:30 PM",
+          "Saturday: 9:30 AM – 1:30 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJyZLcTBh_j4ARz-WCyo4TW9g",
+      "id": "ChIJyZLcTBh_j4ARz-WCyo4TW9g",
+      "name": "Southeast Family Health Center Clinic",
+      "address": "2403 Keith St, San Francisco, CA 94124, USA",
+      "location": {
+        "latitude": 37.7257193,
+        "longitude": -122.39253519999998
+      },
+      "rating": 4.2,
+      "user_ratings_total": 36,
+      "phone": "(415) 671-7000",
+      "website": "https://www.sf.gov/location--southeast-family-health-center",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Tuesday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Wednesday: 8:00 AM – 12:00 PM, 2:00 – 5:00 PM",
+          "Thursday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Friday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T20:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJoQJYmx1-j4ARUWaEUn8jhaM",
+      "id": "ChIJoQJYmx1-j4ARUWaEUn8jhaM",
+      "name": "Smart Medicine SF: Vinh Ngo, MD",
+      "address": "2369 Ocean Ave, San Francisco, CA 94127, USA",
+      "location": {
+        "latitude": 37.7297253,
+        "longitude": -122.46928949999999
+      },
+      "rating": 5,
+      "user_ratings_total": 39,
+      "phone": "(628) 313-3309",
+      "website": "https://smartmedsf.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "types": [
+        "wellness_center",
+        "body_art_service",
+        "spa",
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 10:00 AM – 4:00 PM",
+          "Wednesday: 9:00 AM – 5:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 6:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJyUTcW8t5j4ARN2lbbkmlVNY",
+      "id": "ChIJyUTcW8t5j4ARN2lbbkmlVNY",
+      "name": "Dr. Brian J. Hamway, MD",
+      "address": "192 Beacon St, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6394204,
+        "longitude": -122.402311
+      },
+      "rating": 3.7,
+      "user_ratings_total": 3,
+      "phone": "(415) 854-1575",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 1:00 AM",
+          "Tuesday: 9:00 AM – 1:00 AM",
+          "Wednesday: 9:00 AM – 1:00 AM",
+          "Thursday: 9:00 AM – 1:00 AM",
+          "Friday: 9:00 AM – 1:00 AM",
+          "Saturday: 9:00 AM – 1:00 AM",
+          "Sunday: 9:00 AM – 1:00 AM"
+        ],
+        "nextCloseTime": "2025-12-06T09:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJQ9T4AzV5j4ARwpH640I9iZw",
+      "id": "ChIJQ9T4AzV5j4ARwpH640I9iZw",
+      "name": "SimonMed Imaging - South San Francisco",
+      "address": "600 Gateway Blvd Suite 101, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6573132,
+        "longitude": -122.39881790000001
+      },
+      "rating": 4.5,
+      "user_ratings_total": 28,
+      "phone": "(650) 491-6705",
+      "website": "https://www.simonmed.com/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 4:30 PM",
+          "Tuesday: 8:00 AM – 4:30 PM",
+          "Wednesday: 8:00 AM – 4:30 PM",
+          "Thursday: 8:00 AM – 4:30 PM",
+          "Friday: 8:00 AM – 4:30 PM",
+          "Saturday: 9:00 AM – 6:00 PM",
+          "Sunday: 9:00 AM – 6:00 PM"
+        ],
+        "nextCloseTime": "2025-12-06T00:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJPw1qD_V_j4AR_dSI4J3SO2g",
+      "id": "ChIJPw1qD_V_j4AR_dSI4J3SO2g",
+      "name": "One Medical Primary Care Clinic - Mission Bay",
+      "address": "1285 4th St, San Francisco, CA 94158, USA",
+      "location": {
+        "latitude": 37.7720979,
+        "longitude": -122.3911092
+      },
+      "rating": 4.5,
+      "user_ratings_total": 46,
+      "phone": "(888) 663-6331",
+      "website": "https://onemedical.com/locations/sf/mission-bay?y_source=1_MTA1Mzk0OTMyNy03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 4:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJieCThDCHhYARk5XBWcOpa5Y",
+      "id": "ChIJieCThDCHhYARk5XBWcOpa5Y",
+      "name": "Lawrence G Shore, M.D.",
+      "address": "3838 California St rm 805, San Francisco, CA 94118, USA",
+      "location": {
+        "latitude": 37.7861806,
+        "longitude": -122.4576078
+      },
+      "rating": 5,
+      "user_ratings_total": 63,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-provider/dr-lawrence-g-shore-1046238215",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJswJh_aZ5j4AR_utLzCcysoc",
+      "id": "ChIJswJh_aZ5j4AR_utLzCcysoc",
+      "name": "Dr. Romeo C. David, MD",
+      "address": "161 S Spruce Ave Ste 201, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6490718,
+        "longitude": -122.418101
+      },
+      "rating": 3.3,
+      "user_ratings_total": 7,
+      "phone": "(650) 588-2240",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJN5cs7mN5j4ARHIWflE6QgC8",
+      "id": "ChIJN5cs7mN5j4ARHIWflE6QgC8",
+      "name": "Doko MD",
+      "address": "611 Gateway Blvd Ste 120, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.658699299999995,
+        "longitude": -122.40015550000001
+      },
+      "rating": 4.2,
+      "user_ratings_total": 5,
+      "phone": "(888) 910-3656",
+      "website": "https://doko.md/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJgQc3jcd9j4AR22tbJy_OAKE",
+      "id": "ChIJgQc3jcd9j4AR22tbJy_OAKE",
+      "name": "Dr. Marie A. Lewandowski, MD",
+      "address": "2325 Ocean Ave # 1, San Francisco, CA 94127, USA",
+      "location": {
+        "latitude": 37.7294307,
+        "longitude": -122.4688396
+      },
+      "rating": 4.4,
+      "user_ratings_total": 9,
+      "phone": "(415) 452-2000",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-marie-a-lewandowski",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 1:00 – 5:00 PM",
+          "Tuesday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Wednesday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Thursday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Friday: 8:00 AM – 12:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T20:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJC2M3sr59j4AR-7PBM9oiNzI",
+      "id": "ChIJC2M3sr59j4AR-7PBM9oiNzI",
+      "name": "Dr. David P. Shu, MD",
+      "address": "2645 Ocean Ave #207, San Francisco, CA 94132, USA",
+      "location": {
+        "latitude": 37.7317805,
+        "longitude": -122.4741006
+      },
+      "rating": 4.2,
+      "user_ratings_total": 12,
+      "phone": "(415) 333-3302",
+      "website": "https://weence.com/medical/doctors/san-francisco/dr-david-p-shu-md/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 9:00 AM – 5:00 PM",
+          "Wednesday: 9:00 AM – 5:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJjSKfPuJ-j4ARXPBfaLyf6hk",
+      "id": "ChIJjSKfPuJ-j4ARXPBfaLyf6hk",
+      "name": "Ho Sai-Sun MD",
+      "address": "2858 San Bruno Ave, San Francisco, CA 94134, USA",
+      "location": {
+        "latitude": 37.725609299999995,
+        "longitude": -122.40303030000001
+      },
+      "rating": 5,
+      "user_ratings_total": 12,
+      "phone": "(415) 337-6135",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJa9dgHzN-j4ARhLw-wak5tvo",
+      "id": "ChIJa9dgHzN-j4ARhLw-wak5tvo",
+      "name": "Jonathan H. Lee, M.D.",
+      "address": "1580 Valencia St Floor 3, San Francisco, CA 94110, USA",
+      "location": {
+        "latitude": 37.7474305,
+        "longitude": -122.420773
+      },
+      "rating": 5,
+      "user_ratings_total": 19,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-jonathan-h-lee?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4ARvneIjrzRhFg",
+      "id": "ChIJY2_CoHt5j4ARvneIjrzRhFg",
+      "name": "Dr. Robert E. Marshall, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.659622,
+        "longitude": -122.43946179999998
+      },
+      "rating": 5,
+      "user_ratings_total": 2,
+      "phone": "(650) 742-2000",
+      "website": "https://mydoctor.kaiserpermanente.org/ncal/provider/robertmarshall/offices/?ctab=Offices+%26+Directions&to=2",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4ARZWPmQ7Ix-ek",
+      "id": "ChIJY2_CoHt5j4ARZWPmQ7Ix-ek",
+      "name": "Dr. Liya Dorfman, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.659206000000005,
+        "longitude": -122.43911539999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(650) 742-2000",
+      "website": "http://healthy.kaiserpermanente.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJKaSFwiR-j4ARw-AKFXWBb-s",
+      "id": "ChIJKaSFwiR-j4ARw-AKFXWBb-s",
+      "name": "Dr. Ricardo A. Alvarez, MD",
+      "address": "240 Shotwell St, San Francisco, CA 94110, USA",
+      "location": {
+        "latitude": 37.7647523,
+        "longitude": -122.41656560000001
+      },
+      "rating": 4,
+      "user_ratings_total": 4,
+      "phone": "(415) 552-3870",
+      "website": "http://www.mnhc.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4ARVq3JRDwipso",
+      "id": "ChIJY2_CoHt5j4ARVq3JRDwipso",
+      "name": "Dr. Issa A. Khouri, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.659206000000005,
+        "longitude": -122.43911539999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(650) 742-2100",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJsTwLd5OAhYARXyTFvkjPi3c",
+      "id": "ChIJsTwLd5OAhYARXyTFvkjPi3c",
+      "name": "Ming Li Tsang M.D.",
+      "address": "909 Hyde St #432, San Francisco, CA 94109, USA",
+      "location": {
+        "latitude": 37.7893648,
+        "longitude": -122.4174127
+      },
+      "rating": 4.8,
+      "user_ratings_total": 78,
+      "phone": "(415) 474-2162",
+      "website": "https://www.tmclinicsf.com/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:30 PM",
+          "Tuesday: 9:00 AM – 5:30 PM",
+          "Wednesday: 9:00 AM – 5:30 PM",
+          "Thursday: 9:00 AM – 5:30 PM",
+          "Friday: 9:00 AM – 5:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ24R5_uOHhYARwZZQak5M3-4",
+      "id": "ChIJ24R5_uOHhYARwZZQak5M3-4",
+      "name": "Ryan Cudahy, MD",
+      "address": "24 Willie Mays Plaza Ste 302, San Francisco, CA 94107, USA",
+      "location": {
+        "latitude": 37.7784845,
+        "longitude": -122.38787780000001
+      },
+      "rating": 2.6,
+      "user_ratings_total": 15,
+      "phone": "(415) 379-2900",
+      "website": "https://www.ucsfhealth.org/providers/dr-ryan-cudahy",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4ARWb5DV9wgmlI",
+      "id": "ChIJY2_CoHt5j4ARWb5DV9wgmlI",
+      "name": "Dr. Alice Yeh, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6591974,
+        "longitude": -122.4393133
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(650) 742-2000",
+      "website": "https://mydoctor.kaiserpermanente.org/ncal/providers/yeh",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJc9hNDVR4j4AR4ZT0BlREKns",
+      "id": "ChIJc9hNDVR4j4AR4ZT0BlREKns",
+      "name": "Dorn Gregory H MD",
+      "address": "701 Gateway Blvd # 400, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.660138700000005,
+        "longitude": -122.3976494
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(650) 616-0050",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJpZT_inl5j4AR10FIiUZ4OLo",
+      "id": "ChIJpZT_inl5j4AR10FIiUZ4OLo",
+      "name": "Optica Optometry",
+      "address": "988 El Camino Real Suite# 5, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6548175,
+        "longitude": -122.43335110000001
+      },
+      "rating": 4.9,
+      "user_ratings_total": 356,
+      "phone": "(650) 866-4641",
+      "website": "http://www.opticaoptometry.com/?utm_source=google&utm_medium=gmb&utm_campaign=gmb",
+      "types": [
+        "health",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 1:30 PM, 3:00 – 6:00 PM",
+          "Tuesday: 10:00 AM – 1:30 PM, 3:00 – 6:00 PM",
+          "Wednesday: 10:00 AM – 1:30 PM, 3:00 – 6:00 PM",
+          "Thursday: 10:00 AM – 1:30 PM, 3:00 – 6:00 PM",
+          "Friday: 10:00 AM – 1:30 PM, 3:00 – 6:00 PM",
+          "Saturday: 9:00 AM – 4:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T21:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4AR0hIoJ9VGE7U",
+      "id": "ChIJY2_CoHt5j4AR0hIoJ9VGE7U",
+      "name": "Dr. Jae S. Park, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6591974,
+        "longitude": -122.4393133
+      },
+      "rating": 1,
+      "user_ratings_total": 1,
+      "phone": "(650) 742-2000",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4ARzsnkEiksaBQ",
+      "id": "ChIJY2_CoHt5j4ARzsnkEiksaBQ",
+      "name": "Dr. Danica N. Barron, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.659206000000005,
+        "longitude": -122.43911539999999
+      },
+      "rating": 3,
+      "user_ratings_total": 2,
+      "phone": "(650) 742-2000",
+      "website": "http://healthy.kaiserpermanente.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJTWL7YGt-j4ARZO7_lONKehY",
+      "id": "ChIJTWL7YGt-j4ARZO7_lONKehY",
+      "name": "Avril Swan, MD",
+      "address": "1286 Sanchez St a, San Francisco, CA 94114, USA",
+      "location": {
+        "latitude": 37.748593299999996,
+        "longitude": -122.4295392
+      },
+      "rating": 5,
+      "user_ratings_total": 3,
+      "phone": "(415) 642-0333",
+      "website": "http://www.wholefamilymd.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 4:00 PM",
+          "Tuesday: 9:00 AM – 4:00 PM",
+          "Wednesday: 9:00 AM – 4:00 PM",
+          "Thursday: 9:00 AM – 4:00 PM",
+          "Friday: 9:00 AM – 4:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4AR0NhY8V-C9P4",
+      "id": "ChIJY2_CoHt5j4AR0NhY8V-C9P4",
+      "name": "Dr. Rozanda Y. Lee, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6591974,
+        "longitude": -122.4393133
+      },
+      "rating": 1,
+      "user_ratings_total": 1,
+      "phone": "(650) 742-2000",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJY2_CoHt5j4AR5A8vxsBBFwA",
+      "id": "ChIJY2_CoHt5j4AR5A8vxsBBFwA",
+      "name": "Dr. Shandra K. Yoshimi, MD",
+      "address": "1200 El Camino Real, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6591974,
+        "longitude": -122.4393133
+      },
+      "rating": 3,
+      "user_ratings_total": 2,
+      "phone": "(650) 742-2000",
+      "website": "https://www.kaiserpermanente.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJ484yK-N-j4ARn0tVfvepjKs",
+      "id": "ChIJ484yK-N-j4ARn0tVfvepjKs",
+      "name": "North East Medical Services (NEMS) - San Bruno Avenue",
+      "address": "2574 San Bruno Ave, San Francisco, CA 94134, USA",
+      "location": {
+        "latitude": 37.7289917,
+        "longitude": -122.4044726
+      },
+      "rating": 3.9,
+      "user_ratings_total": 125,
+      "phone": "(415) 391-9686",
+      "website": "https://nems.org/",
+      "types": [
+        "dental_clinic",
+        "pharmacy",
+        "point_of_interest",
+        "health",
+        "store",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 6:00 PM",
+          "Tuesday: 8:00 AM – 6:00 PM",
+          "Wednesday: 8:00 AM – 6:00 PM",
+          "Thursday: 8:00 AM – 6:00 PM",
+          "Friday: 8:00 AM – 6:00 PM",
+          "Saturday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJqRhcpY6AhYARwQ-zDkS9q10",
+      "id": "ChIJqRhcpY6AhYARwQ-zDkS9q10",
+      "name": "Downtown Medical Group",
+      "address": "490 Post St STE 900, San Francisco, CA 94102, USA",
+      "location": {
+        "latitude": 37.788212,
+        "longitude": -122.4097867
+      },
+      "rating": 4.5,
+      "user_ratings_total": 521,
+      "phone": "(415) 213-4387",
+      "website": "http://www.downtownmedical.com/",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 4:30 PM",
+          "Tuesday: 8:30 AM – 4:30 PM",
+          "Wednesday: 8:30 AM – 4:30 PM",
+          "Thursday: 8:30 AM – 4:30 PM",
+          "Friday: 8:30 AM – 4:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJeQJyF2WAhYARAFIJoEzU-Wg",
+      "id": "ChIJeQJyF2WAhYARAFIJoEzU-Wg",
+      "name": "One Medical Primary Care Clinic - Spear Street",
+      "address": "201 Spear St #230, San Francisco, CA 94105, USA",
+      "location": {
+        "latitude": 37.7912629,
+        "longitude": -122.39201519999999
+      },
+      "rating": 4.3,
+      "user_ratings_total": 46,
+      "phone": "(888) 663-6331",
+      "website": "https://onemedical.com/locations/sf/201spear?y_source=1_MTA1Mzk0OTM1MS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 6:00 PM",
+          "Tuesday: 8:00 AM – 6:00 PM",
+          "Wednesday: 8:00 AM – 6:00 PM",
+          "Thursday: 8:00 AM – 6:00 PM",
+          "Friday: 8:00 AM – 6:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJO4ju5Q-fj4ARvFQIymk0t3Y",
+      "id": "ChIJO4ju5Q-fj4ARvFQIymk0t3Y",
+      "name": "San Mateo Medical Center",
+      "address": "222 W 39th Ave, San Mateo, CA 94403, USA",
+      "location": {
+        "latitude": 37.53126820000001,
+        "longitude": -122.2992982
+      },
+      "rating": 2.9,
+      "user_ratings_total": 293,
+      "phone": "(650) 573-2222",
+      "website": "http://www.sanmateomedicalcenter.org/",
+      "types": [
+        "dental_clinic",
+        "pharmacy",
+        "hospital",
+        "point_of_interest",
+        "health",
+        "store",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJ4Y6oPNd_j4ARXT2dg2P6yxI",
+      "id": "ChIJ4Y6oPNd_j4ARXT2dg2P6yxI",
+      "name": "UCSF Primary Care at China Basin",
+      "address": "185 Berry St Lobby 2, Suite 130, San Francisco, CA 94107, USA",
+      "location": {
+        "latitude": 37.7765973,
+        "longitude": -122.3919488
+      },
+      "rating": 2.8,
+      "user_ratings_total": 24,
+      "phone": "(415) 514-4533",
+      "website": "https://www.ucsfhealth.org/clinics/primary-care-at-china-basin",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJazM9Ucl5j4ARgg3HQIHBwnw",
+      "id": "ChIJazM9Ucl5j4ARgg3HQIHBwnw",
+      "name": "South San Francisco Heart Dentistry",
+      "address": "215 Miller Ave, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6557156,
+        "longitude": -122.40885519999999
+      },
+      "rating": 4.8,
+      "user_ratings_total": 257,
+      "phone": "(650) 763-1223",
+      "website": "https://www.southsfheartdentistry.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing",
+      "types": [
+        "dentist",
+        "dental_clinic",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:00 PM",
+          "Tuesday: 8:30 AM – 5:00 PM",
+          "Wednesday: 8:30 AM – 5:00 PM",
+          "Thursday: 8:30 AM – 5:00 PM",
+          "Friday: 8:30 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJv7NM-TCHhYARu5G02b2Li38",
+      "id": "ChIJv7NM-TCHhYARu5G02b2Li38",
+      "name": "Shilpa M. Shah, M.D.",
+      "address": "2100 Webster St UNIT 516, San Francisco, CA 94115, USA",
+      "location": {
+        "latitude": 37.7905587,
+        "longitude": -122.4321628
+      },
+      "rating": 4.9,
+      "user_ratings_total": 60,
+      "phone": "(415) 600-2402",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-shilpa-shah?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJg9cXYI6AhYARPxpSIM6qdeM",
+      "id": "ChIJg9cXYI6AhYARPxpSIM6qdeM",
+      "name": "Traveler Medical Group, Dr. Jim Y. Savage, MD",
+      "address": "490 Post St STE 225, San Francisco, CA 94102, USA",
+      "location": {
+        "latitude": 37.788463,
+        "longitude": -122.4100035
+      },
+      "rating": 4.1,
+      "user_ratings_total": 49,
+      "phone": "(415) 981-1102",
+      "website": "https://www.hoteldoctorsf.com/",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJ_ZIxNix6j4ARsk2Q9pAG-Ys",
+      "id": "ChIJ_ZIxNix6j4ARsk2Q9pAG-Ys",
+      "name": "Image Orthodontics - South San Francisco Westborough Blvd",
+      "address": "2400 Westborough Blvd #208, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.643007499999996,
+        "longitude": -122.4546775
+      },
+      "rating": 4.8,
+      "user_ratings_total": 576,
+      "phone": "(650) 873-2740",
+      "website": "https://imageorthodontics.com/locations/south-san-francisco-orthodontist/?utm_source=google&utm_medium=organic&utm_campaign=gbp-south-website-clicks",
+      "types": [
+        "dental_clinic",
+        "dentist",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 6:00 PM",
+          "Tuesday: 8:00 AM – 6:00 PM",
+          "Wednesday: 8:00 AM – 6:00 PM",
+          "Thursday: 8:00 AM – 6:00 PM",
+          "Friday: 8:00 AM – 6:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJbUR_utN_j4ARMblUdEKlSoc",
+      "id": "ChIJbUR_utN_j4ARMblUdEKlSoc",
+      "name": "Matthew R Sakumoto, M.D.",
+      "address": "240 King St Suite G2, San Francisco, CA 94107, USA",
+      "location": {
+        "latitude": 37.7776365,
+        "longitude": -122.3929325
+      },
+      "rating": 5,
+      "user_ratings_total": 34,
+      "phone": "(415) 600-2420",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-matthew-r-sakumoto?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJt2bQvZWAhYARRfairNgwtng",
+      "id": "ChIJt2bQvZWAhYARRfairNgwtng",
+      "name": "San Francisco Multi Specialty Medical Group",
+      "address": "1 Daniel Burnham Ct # 365C, San Francisco, CA 94109, USA",
+      "location": {
+        "latitude": 37.786792,
+        "longitude": -122.42244559999997
+      },
+      "rating": 4.7,
+      "user_ratings_total": 54,
+      "phone": "(415) 409-7364",
+      "website": "http://www.sfmmg.com/",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ2cEWnZWAhYARbcAQO48xEik",
+      "id": "ChIJ2cEWnZWAhYARbcAQO48xEik",
+      "name": "Jonathan F. Nordlicht, M.D.",
+      "address": "3838 California St Floor 3, San Francisco, CA 94118, USA",
+      "location": {
+        "latitude": 37.7861106,
+        "longitude": -122.45759100000001
+      },
+      "rating": 5,
+      "user_ratings_total": 124,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-doctor/dr-jonathan-f-nordlicht?utm_source=yelp&utm_medium=social&utm_content=branded-url&utm_campaign=spmf-yelp-doctors",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ899Dnb55j4ARaWlR30KNeN0",
+      "id": "ChIJ899Dnb55j4ARaWlR30KNeN0",
+      "name": "Dr. Alex Bamdad",
+      "address": "1435 Huntington Ave STE 330, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6427154,
+        "longitude": -122.4200515
+      },
+      "rating": 5,
+      "user_ratings_total": 11,
+      "phone": "(650) 794-1800",
+      "website": "http://www.dralexbamdad.com/",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 6:30 PM",
+          "Tuesday: 9:00 AM – 6:30 PM",
+          "Wednesday: 9:00 AM – 6:30 PM",
+          "Thursday: 9:00 AM – 6:30 PM",
+          "Friday: 9:00 AM – 2:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T22:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJISWN95uHhYARqnROTEOAmK0",
+      "id": "ChIJISWN95uHhYARqnROTEOAmK0",
+      "name": "Trinh M Green, M.D.",
+      "address": "3838 California St rm 805, San Francisco, CA 94118, USA",
+      "location": {
+        "latitude": 37.786153399999996,
+        "longitude": -122.4575227
+      },
+      "rating": 4.7,
+      "user_ratings_total": 39,
+      "phone": "(415) 600-5400",
+      "website": "https://www.sutterhealth.org/find-provider/dr-trinh-m-green-1046248374",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJL9P5CsmYj4ARRrmtzoD4ZT4",
+      "id": "ChIJL9P5CsmYj4ARRrmtzoD4ZT4",
+      "name": "Myriad Women's Health",
+      "address": "233 E Grand Ave., South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6551644,
+        "longitude": -122.39691760000001
+      },
+      "rating": 2.6,
+      "user_ratings_total": 44,
+      "phone": "(888) 268-6795",
+      "website": "https://myriad.com/",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 8:00 PM",
+          "Tuesday: 8:00 AM – 8:00 PM",
+          "Wednesday: 8:00 AM – 8:00 PM",
+          "Thursday: 8:00 AM – 8:00 PM",
+          "Friday: 8:00 AM – 8:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T04:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ27yZtnl5j4ARclXKmgURM6A",
+      "id": "ChIJ27yZtnl5j4ARclXKmgURM6A",
+      "name": "Human Longevity, Inc.",
+      "address": "600 Gateway Blvd Suite 101, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.6573132,
+        "longitude": -122.39881790000001
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(844) 838-3322",
+      "website": "https://humanlongevity.com/",
+      "types": [
+        "hospital",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJg2PL2lmHhYARLICti5gT40s",
+      "id": "ChIJg2PL2lmHhYARLICti5gT40s",
+      "name": "UCSF Medical Center",
+      "address": "505 Parnassus Ave, San Francisco, CA 94143, USA",
+      "location": {
+        "latitude": 37.763104399999996,
+        "longitude": -122.4578806
+      },
+      "rating": 3.5,
+      "user_ratings_total": 346,
+      "phone": "(415) 476-1000",
+      "website": "https://www.ucsfhealth.org/",
+      "types": [
+        "hospital",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJaT-uQTCBhYARdcxdDjM5IaM",
+      "id": "ChIJaT-uQTCBhYARdcxdDjM5IaM",
+      "name": "Dr. Nasser Mohamed, MD - Osra Medical",
+      "address": "2215 Post St #2, San Francisco, CA 94115, USA",
+      "location": {
+        "latitude": 37.7843048,
+        "longitude": -122.438445
+      },
+      "rating": 4.3,
+      "user_ratings_total": 10,
+      "phone": "(415) 954-2220",
+      "website": "https://www.osramedical.com/?utm_source=google&utm_medium=organic&utm_campaign=osra",
+      "types": [
+        "doctor",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 9:00 AM – 5:00 PM",
+          "Wednesday: 9:00 AM – 5:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJeZp9PTh5j4ARrQeWkym0bPA",
+      "id": "ChIJeZp9PTh5j4ARrQeWkym0bPA",
+      "name": "Emergency Room | Kaiser Permanente South San Francisco Medical Center",
+      "address": "1200 El Camino Real Hospital Tower, 1st Floor, South San Francisco, CA 94080, USA",
+      "location": {
+        "latitude": 37.659206000000005,
+        "longitude": -122.43911539999999
+      },
+      "rating": 3.2,
+      "user_ratings_total": 30,
+      "phone": "(650) 742-2511",
+      "website": "https://healthy.kaiserpermanente.org/northern-california/facilities/south-san-francisco-medical-center-100319",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJTZI5ZFeHhYARwnqAejRQoNg",
+      "id": "ChIJTZI5ZFeHhYARwnqAejRQoNg",
+      "name": "UCSF General Internal Medicine at Post Street",
+      "address": "First and Second Floors, 1545 Divisadero St, San Francisco, CA 94115, USA",
+      "location": {
+        "latitude": 37.7840345,
+        "longitude": -122.43991170000001
+      },
+      "rating": 3.7,
+      "user_ratings_total": 35,
+      "phone": "(415) 353-7900",
+      "website": "https://www.ucsfhealth.org/clinics/general-internal-medicine-at-post-street?utm_source=GMBSocialClimb&utm_medium=UCSFGeneralInternalMedicineatPostStreet",
+      "types": [
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:00 PM",
+          "Tuesday: 8:30 AM – 5:00 PM",
+          "Wednesday: 8:30 AM – 5:00 PM",
+          "Thursday: 8:30 AM – 5:00 PM",
+          "Friday: 8:30 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5437 @@
+{
+  "search_query": "Doctors in Fillmore, California",
+  "search_date": "2025-12-05T18:08:09.188Z",
+  "total_results": 49,
+  "results": [
+    {
+      "place_id": "ChIJaVSvI1vM6YARSwYJCxJt7GM",
+      "id": "ChIJaVSvI1vM6YARSwYJCxJt7GM",
+      "name": "Fillmore Family Medical Group",
+      "address": "828 Ventura St # 100, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.39544,
+        "longitude": -118.92121399999999
+      },
+      "rating": 3.4,
+      "user_ratings_total": 15,
+      "phone": "(805) 524-2000",
+      "website": "https://vchca.org/health-clinics/fillmore-family-medical-group/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ92kEW07M6YARgTHwRdOcgqo",
+      "id": "ChIJ92kEW07M6YARgTHwRdOcgqo",
+      "name": "Clinicas Fillmore Health Center",
+      "address": "355 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4002809,
+        "longitude": -118.91397080000002
+      },
+      "rating": 4.7,
+      "user_ratings_total": 222,
+      "phone": "(805) 524-4926",
+      "website": "https://www.clinicas.org/content/fillmore",
+      "types": [
+        "dental_clinic",
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 20,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 8:00 PM",
+          "Tuesday: 9:00 AM – 5:30 PM",
+          "Wednesday: 9:00 AM – 5:30 PM",
+          "Thursday: 9:00 AM – 8:00 PM",
+          "Friday: 9:00 AM – 5:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJYY7tN1vM6YART5uBYe1HPbo",
+      "id": "ChIJYY7tN1vM6YART5uBYe1HPbo",
+      "name": "Community Memorial Health Center – Fillmore",
+      "address": "852 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395157,
+        "longitude": -118.92199799999999
+      },
+      "rating": 2.9,
+      "user_ratings_total": 10,
+      "phone": "(805) 524-2672",
+      "website": "https://www.mycmh.org/locations/community-memorial-clinic-fillmore/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 9:00 AM – 5:00 PM",
+          "Wednesday: 9:00 AM – 5:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJbZF85U7M6YARmYC1TGhD9DQ",
+      "id": "ChIJbZF85U7M6YARmYC1TGhD9DQ",
+      "name": "Bautista Medical Group",
+      "address": "427 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4014667,
+        "longitude": -118.91424350000001
+      },
+      "rating": 4.8,
+      "user_ratings_total": 13,
+      "phone": "(805) 524-2559",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Closed",
+          "Tuesday: 9:00 AM – 5:30 PM",
+          "Wednesday: Closed",
+          "Thursday: 9:00 AM – 5:30 PM",
+          "Friday: 2:00 – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-05T22:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJUUEPwntbS4cRD8KKIJebQ_U",
+      "id": "ChIJUUEPwntbS4cRD8KKIJebQ_U",
+      "name": "Fillmore Clinic",
+      "address": "700 UT-99 #3, Fillmore, UT 84631, USA",
+      "location": {
+        "latitude": 38.9542808,
+        "longitude": -112.34058379999999
+      },
+      "rating": 5,
+      "user_ratings_total": 71,
+      "phone": "(435) 743-5555",
+      "website": "https://intermountainhealthcare.org/locations/fillmore-clinic?utm_campaign=gmb&utm_medium=organic&utm_source=local",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJgV91JFvM6YARiWVNTJAQASM",
+      "id": "ChIJgV91JFvM6YARiWVNTJAQASM",
+      "name": "Dr. Amelia J. Breckenridge",
+      "address": "828 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3953792,
+        "longitude": -118.92129860000001
+      },
+      "rating": 5,
+      "user_ratings_total": 2,
+      "phone": "(805) 524-2000",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJu9cqr0_M6YARg_RaAbZ0gYY",
+      "id": "ChIJu9cqr0_M6YARg_RaAbZ0gYY",
+      "name": "Bautista Jorge O",
+      "address": "427 Central Ave #1957, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.401453,
+        "longitude": -118.914195
+      },
+      "rating": 5,
+      "user_ratings_total": 5,
+      "phone": "(805) 524-2559",
+      "types": [
+        "consultant",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 6:00 PM",
+          "Tuesday: 9:00 AM – 6:00 PM",
+          "Wednesday: 9:00 AM – 6:00 PM",
+          "Thursday: 9:00 AM – 6:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJD6gCAk_M6YAR3YRc9ObgBo8",
+      "id": "ChIJD6gCAk_M6YAR3YRc9ObgBo8",
+      "name": "Hakansson Mikael K MD",
+      "address": "533 Sespe Ave C, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.400799,
+        "longitude": -118.91505799999999
+      },
+      "rating": 4.1,
+      "user_ratings_total": 19,
+      "phone": "(805) 524-2749",
+      "website": "https://www.hakanssonmd.com/insurance",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJYY7tN1vM6YARGNZtir1XWVI",
+      "id": "ChIJYY7tN1vM6YARGNZtir1XWVI",
+      "name": "Dr. Raymond M. Menchaca, MD",
+      "address": "852 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395157,
+        "longitude": -118.92199799999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(805) 524-2672",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJD6gCAk_M6YARrcxOX85jwcE",
+      "id": "ChIJD6gCAk_M6YARrcxOX85jwcE",
+      "name": "Bundy Logan MD",
+      "address": "533 Sespe Ave STE B, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.400799,
+        "longitude": -118.91505799999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(805) 524-6700",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 4:00 PM",
+          "Tuesday: 8:30 AM – 4:00 PM",
+          "Wednesday: 8:30 AM – 4:00 PM",
+          "Thursday: 9:00 AM – 12:00 PM",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-08T16:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ-6bv00_M6YARYr1xfIO7GOk",
+      "id": "ChIJ-6bv00_M6YARYr1xfIO7GOk",
+      "name": "Fillmore Animal Hospital",
+      "address": "557 Santa Clara St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.398238,
+        "longitude": -118.915326
+      },
+      "rating": 4.6,
+      "user_ratings_total": 123,
+      "phone": "(805) 524-2661",
+      "website": "http://www.fillmoreanimalhospital.com/",
+      "types": [
+        "veterinary_care",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 13,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 13,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 13,
+              "minute": 45,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:30 PM",
+          "Tuesday: 8:00 AM – 5:30 PM",
+          "Wednesday: 8:30 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:30 PM",
+          "Friday: 8:30 AM – 1:45 PM",
+          "Saturday: 8:30 AM – 1:45 PM",
+          "Sunday: 8:30 AM – 1:45 PM"
+        ],
+        "nextCloseTime": "2025-12-05T21:45:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJaVSvI1vM6YARKfAVLOMOXEA",
+      "id": "ChIJaVSvI1vM6YARKfAVLOMOXEA",
+      "name": "Dr. Meghan E. Ryall, MD",
+      "address": "828 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3954599,
+        "longitude": -118.92129369999999
+      },
+      "phone": "(805) 524-2000",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 5:00 PM",
+          "Tuesday: 9:00 AM – 5:00 PM",
+          "Wednesday: 9:00 AM – 5:00 PM",
+          "Thursday: 9:00 AM – 5:00 PM",
+          "Friday: 9:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJQ4xw707M6YARExPwb8VzCdY",
+      "id": "ChIJQ4xw707M6YARExPwb8VzCdY",
+      "name": "Heritage Valley Eye Care",
+      "address": "414 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4012719,
+        "longitude": -118.913731
+      },
+      "rating": 4.4,
+      "user_ratings_total": 25,
+      "phone": "(805) 524-2552",
+      "website": "http://hveye.com/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 12,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 12,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 12,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 12,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 12:30 PM, 1:30 – 5:30 PM",
+          "Tuesday: 8:30 AM – 12:30 PM, 1:30 – 5:30 PM",
+          "Wednesday: Closed",
+          "Thursday: 8:30 AM – 12:30 PM, 1:30 – 5:30 PM",
+          "Friday: 8:30 AM – 12:30 PM, 1:30 – 5:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T20:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJQcLXuVvN6YARPo6TDEBvErs",
+      "id": "ChIJQcLXuVvN6YARPo6TDEBvErs",
+      "name": "Second Wave Physical Therapy",
+      "address": "552 Sespe Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4002207,
+        "longitude": -118.9156067
+      },
+      "rating": 5,
+      "user_ratings_total": 36,
+      "phone": "(805) 250-7505",
+      "website": "https://www.secondwavept.com/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:00 PM",
+          "Tuesday: 8:30 AM – 5:00 PM",
+          "Wednesday: 8:30 AM – 5:00 PM",
+          "Thursday: 8:30 AM – 5:00 PM",
+          "Friday: 8:30 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJI3Z19VDM6YARd2FYSz7OeFM",
+      "id": "ChIJI3Z19VDM6YARd2FYSz7OeFM",
+      "name": "Vons",
+      "address": "636 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395021,
+        "longitude": -118.91634469999998
+      },
+      "rating": 4.2,
+      "user_ratings_total": 685,
+      "phone": "(805) 524-1445",
+      "website": "https://local.vons.com/ca/fillmore/636-ventura-st.html",
+      "types": [
+        "grocery_store",
+        "deli",
+        "florist",
+        "supermarket",
+        "butcher_shop",
+        "bakery",
+        "market",
+        "food_delivery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 6:00 AM – 10:00 PM",
+          "Tuesday: 6:00 AM – 10:00 PM",
+          "Wednesday: 6:00 AM – 10:00 PM",
+          "Thursday: 6:00 AM – 10:00 PM",
+          "Friday: 6:00 AM – 10:00 PM",
+          "Saturday: 6:00 AM – 10:00 PM",
+          "Sunday: 6:00 AM – 10:00 PM"
+        ],
+        "nextCloseTime": "2025-12-06T06:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJZXqIKtnN6YARTWhtH2IVK6A",
+      "id": "ChIJZXqIKtnN6YARTWhtH2IVK6A",
+      "name": "Fillmore Acupuncture Health Center",
+      "address": "448 Santa Clara St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3981792,
+        "longitude": -118.91261279999999
+      },
+      "rating": 5,
+      "user_ratings_total": 4,
+      "phone": "(805) 616-9973",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 10,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 15,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 15,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 15,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 15,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:30 AM – 3:30 PM",
+          "Tuesday: 10:30 AM – 3:30 PM",
+          "Wednesday: 10:30 AM – 3:30 PM",
+          "Thursday: Closed",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: 10:30 AM – 3:30 PM"
+        ],
+        "nextOpenTime": "2025-12-07T18:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ3d8HBE_M6YARF-ZfMxjo_M4",
+      "id": "ChIJ3d8HBE_M6YARF-ZfMxjo_M4",
+      "name": "Mark Pratt DDS",
+      "address": "543 Sespe Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.400636399999996,
+        "longitude": -118.91538349999999
+      },
+      "rating": 5,
+      "user_ratings_total": 203,
+      "phone": "(805) 524-2077",
+      "website": "http://www.fillmoresmiles.com/",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-08T16:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJkYFxJFvM6YARNxpmBzIOQFk",
+      "id": "ChIJkYFxJFvM6YARNxpmBzIOQFk",
+      "name": "Dr. Jaime Arana",
+      "address": "828 Ventura St Ste 100, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3954045,
+        "longitude": -118.92131769999999
+      },
+      "phone": "(805) 524-2000",
+      "website": "https://hospitals.vchca.org/meet-dr-arana",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJv1FzcJLM6YARqR2xcTagG0U",
+      "id": "ChIJv1FzcJLM6YARqR2xcTagG0U",
+      "name": "Dollar General",
+      "address": "1154 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.393883699999996,
+        "longitude": -118.92880029999999
+      },
+      "rating": 4.3,
+      "user_ratings_total": 283,
+      "phone": "(805) 514-0384",
+      "website": "https://www.dollargeneral.com/store-directory/ca/fillmore/15435",
+      "types": [
+        "gift_shop",
+        "convenience_store",
+        "drugstore",
+        "discount_store",
+        "grocery_store",
+        "food_store",
+        "health",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 9:00 PM",
+          "Tuesday: 8:00 AM – 9:00 PM",
+          "Wednesday: 8:00 AM – 9:00 PM",
+          "Thursday: 8:00 AM – 9:00 PM",
+          "Friday: 8:00 AM – 9:00 PM",
+          "Saturday: 8:00 AM – 9:00 PM",
+          "Sunday: 8:00 AM – 9:00 PM"
+        ],
+        "nextCloseTime": "2025-12-06T05:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJUYeDNmXN6YARWE1kFB4dw8g",
+      "id": "ChIJUYeDNmXN6YARWE1kFB4dw8g",
+      "name": "CVS",
+      "address": "328 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3996269,
+        "longitude": -118.91327449999999
+      },
+      "rating": 2.7,
+      "user_ratings_total": 25,
+      "phone": "(805) 524-0052",
+      "website": "https://www.cvs.com/store-locator/fillmore-ca-pharmacies/328-central-avenue-fillmore-ca-93015/storeid=11305?WT.mc_id=LS_GOOGLE_FS_11305",
+      "types": [
+        "drugstore",
+        "convenience_store",
+        "clothing_store",
+        "food_store",
+        "health",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 7:00 PM",
+          "Tuesday: 10:00 AM – 7:00 PM",
+          "Wednesday: 10:00 AM – 7:00 PM",
+          "Thursday: 10:00 AM – 7:00 PM",
+          "Friday: 10:00 AM – 7:00 PM",
+          "Saturday: 9:00 AM – 2:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T03:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJq4K-rE_M6YARhnLyBI1iV4Q",
+      "id": "ChIJq4K-rE_M6YARhnLyBI1iV4Q",
+      "name": "David Norgaard DC",
+      "address": "540 Sespe Ave # 1, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4002024,
+        "longitude": -118.9150607
+      },
+      "rating": 5,
+      "user_ratings_total": 6,
+      "phone": "(805) 524-3755",
+      "types": [
+        "chiropractor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 5:00 PM",
+          "Tuesday: Closed",
+          "Wednesday: 10:00 AM – 5:00 PM",
+          "Thursday: Closed",
+          "Friday: 10:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJYY7tN1vM6YAR0OLqHp4tsYE",
+      "id": "ChIJYY7tN1vM6YAR0OLqHp4tsYE",
+      "name": "Sendi M. Flores, PA",
+      "address": "852 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395157,
+        "longitude": -118.92199799999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(805) 524-2672",
+      "website": "http://www.cmhshealth.org/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJoRXQjmjM6YARuniMPtL8mUY",
+      "id": "ChIJoRXQjmjM6YARuniMPtL8mUY",
+      "name": "Fillmore Dental Group",
+      "address": "1317 W Ventura St suite c, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3943521,
+        "longitude": -118.9330129
+      },
+      "rating": 4.9,
+      "user_ratings_total": 122,
+      "phone": "(805) 265-3366",
+      "website": "https://fillmoredentalgroup.com/",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJW4FodiwYTi0RSBttnpp6t2o",
+      "id": "ChIJW4FodiwYTi0RSBttnpp6t2o",
+      "name": "Dr junk",
+      "address": "1300 A St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.411283499999996,
+        "longitude": -118.9209025
+      },
+      "rating": 5,
+      "user_ratings_total": 16,
+      "phone": "(805) 816-0840",
+      "types": [
+        "general_contractor",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJFbVqLknM6YAR5TCND3PuyyM",
+      "id": "ChIJFbVqLknM6YAR5TCND3PuyyM",
+      "name": "Fillmore High School",
+      "address": "555 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4032751,
+        "longitude": -118.9161872
+      },
+      "phone": "(805) 524-6100",
+      "website": "http://www.fillmore.k12.ca.us/",
+      "types": [
+        "secondary_school",
+        "school",
+        "health",
+        "government_office",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJYY7tN1vM6YARCpaVlYYiQlU",
+      "id": "ChIJYY7tN1vM6YARCpaVlYYiQlU",
+      "name": "Dr. Heidi L. Escurra, MD",
+      "address": "852 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395165,
+        "longitude": -118.92197619999997
+      },
+      "phone": "(805) 524-2672",
+      "website": "http://www.cmhshealth.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJ8wKjDXrN6YARc54YK9CL8-4",
+      "id": "ChIJ8wKjDXrN6YARc54YK9CL8-4",
+      "name": "CVS Pharmacy",
+      "address": "328 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3996269,
+        "longitude": -118.91327449999999
+      },
+      "rating": 4.7,
+      "user_ratings_total": 15,
+      "phone": "(805) 524-0052",
+      "website": "https://www.cvs.com/store-locator/fillmore-ca-pharmacies/328-central-avenue-fillmore-ca-93015/storeid=11305?WT.mc_id=LS_GOOGLE_RX_11305",
+      "types": [
+        "pharmacy",
+        "store",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 13,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 1:30 PM, 2:00 – 7:00 PM",
+          "Tuesday: 10:00 AM – 1:30 PM, 2:00 – 7:00 PM",
+          "Wednesday: 10:00 AM – 1:30 PM, 2:00 – 7:00 PM",
+          "Thursday: 10:00 AM – 1:30 PM, 2:00 – 7:00 PM",
+          "Friday: 10:00 AM – 1:30 PM, 2:00 – 7:00 PM",
+          "Saturday: 9:00 AM – 2:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T21:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJr1EK70jM6YARx6MY_LtdxV4",
+      "id": "ChIJr1EK70jM6YARx6MY_LtdxV4",
+      "name": "Fillmore Middle School",
+      "address": "543 A St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.40260980000001,
+        "longitude": -118.9206933
+      },
+      "phone": "(805) 524-6070",
+      "website": "https://fillmoremiddleschool.fillmoreusd.org/",
+      "types": [
+        "school",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 6,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 6:00 AM – 3:00 PM",
+          "Tuesday: 6:00 AM – 3:00 PM",
+          "Wednesday: 6:00 AM – 3:00 PM",
+          "Thursday: 6:00 AM – 3:00 PM",
+          "Friday: 6:00 AM – 3:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJAX4pZ07M6YARAt50YUZ6M-M",
+      "id": "ChIJAX4pZ07M6YARAt50YUZ6M-M",
+      "name": "Sanchez J Guillermo DDS",
+      "address": "364 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4005729,
+        "longitude": -118.913626
+      },
+      "rating": 4,
+      "user_ratings_total": 4,
+      "phone": "(805) 524-4448",
+      "website": "http://www.bestfillmoredentist.com/",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 6:00 PM",
+          "Tuesday: 9:00 AM – 6:00 PM",
+          "Wednesday: 9:00 AM – 6:00 PM",
+          "Thursday: 9:00 AM – 6:00 PM",
+          "Friday: 9:00 AM – 6:00 PM",
+          "Saturday: 9:00 AM – 2:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJn4_2lVrM6YARwzVFDG5Zghs",
+      "id": "ChIJn4_2lVrM6YARwzVFDG5Zghs",
+      "name": "Yanni's Best Charbroiled",
+      "address": "736 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3956756,
+        "longitude": -118.91900619999998
+      },
+      "rating": 4.3,
+      "user_ratings_total": 1229,
+      "phone": "(805) 524-1501",
+      "website": "http://www.yannisbest.net/",
+      "types": [
+        "fast_food_restaurant",
+        "hamburger_restaurant",
+        "greek_restaurant",
+        "diner",
+        "breakfast_restaurant",
+        "american_restaurant",
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 7,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 22,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 7:30 AM – 10:30 PM",
+          "Tuesday: 7:30 AM – 10:30 PM",
+          "Wednesday: 7:30 AM – 10:30 PM",
+          "Thursday: 7:30 AM – 10:30 PM",
+          "Friday: 7:30 AM – 10:30 PM",
+          "Saturday: 7:30 AM – 10:30 PM",
+          "Sunday: 7:30 AM – 10:30 PM"
+        ],
+        "nextCloseTime": "2025-12-06T06:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJgciE2VrM6YARLTq4u-Tld4Y",
+      "id": "ChIJgciE2VrM6YARLTq4u-Tld4Y",
+      "name": "Taco Bell",
+      "address": "800 W Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3955518,
+        "longitude": -118.9202904
+      },
+      "rating": 4,
+      "user_ratings_total": 623,
+      "phone": "(805) 524-2891",
+      "website": "https://locations.tacobell.com/ca/fillmore/800-w-ventura-st.html?utm_source=yext&utm_campaign=googlelistings&utm_medium=referral&utm_term=002450&utm_content=website&y_source=1_NjE0MjEyMy03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+      "types": [
+        "fast_food_restaurant",
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 0,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 0,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 0,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 0,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 1,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 12:00 AM",
+          "Tuesday: 8:00 AM – 12:00 AM",
+          "Wednesday: 8:00 AM – 12:00 AM",
+          "Thursday: 8:00 AM – 12:00 AM",
+          "Friday: 8:00 AM – 1:00 AM",
+          "Saturday: 8:00 AM – 1:00 AM",
+          "Sunday: 8:00 AM – 12:00 AM"
+        ],
+        "nextCloseTime": "2025-12-06T09:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ92kEW07M6YARCMTA4dzybvs",
+      "id": "ChIJ92kEW07M6YARCMTA4dzybvs",
+      "name": "Dr. Nasr N. Anees, MD",
+      "address": "355 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4002856,
+        "longitude": -118.9140748
+      },
+      "phone": "(805) 524-5653",
+      "website": "https://www.dignityhealth.org/ourdoctors/1265545321-nasr-anees",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJYY7tN1vM6YARHSdyroQfgKQ",
+      "id": "ChIJYY7tN1vM6YARHSdyroQfgKQ",
+      "name": "Dr. Richard A. Reisman, MD",
+      "address": "852 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395165,
+        "longitude": -118.92197619999997
+      },
+      "phone": "(805) 524-2672",
+      "website": "http://www.cmhshealth.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJufh8vjrN6YAR_EWWWYj9DWQ",
+      "id": "ChIJufh8vjrN6YAR_EWWWYj9DWQ",
+      "name": "Anacapa Orthodontics: Best Orthodontist Fillmore",
+      "address": "543 Sespe Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4007441,
+        "longitude": -118.91542469999999
+      },
+      "rating": 5,
+      "user_ratings_total": 8,
+      "phone": "(805) 643-1266",
+      "website": "https://www.anacapaortho.com/",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 4:00 PM",
+          "Tuesday: 9:00 AM – 4:00 PM",
+          "Wednesday: 9:00 AM – 4:00 PM",
+          "Thursday: 9:00 AM – 4:00 PM",
+          "Friday: 9:00 AM – 4:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ1RrpUVvM6YARXbBVAPROeJ4",
+      "id": "ChIJ1RrpUVvM6YARXbBVAPROeJ4",
+      "name": "McDonald's",
+      "address": "908 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.395158099999996,
+        "longitude": -118.92288529999999
+      },
+      "rating": 3.7,
+      "user_ratings_total": 1851,
+      "phone": "(805) 524-4122",
+      "website": "https://www.mcdonalds.com/us/en-us/location/CA/FILLMORE/908-VENTURA-ST/10962.html?cid=RF:YXT:GMB::Clicks",
+      "types": [
+        "fast_food_restaurant",
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "breakfast_restaurant",
+        "coffee_shop",
+        "cafe",
+        "american_restaurant",
+        "food_store",
+        "store",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 5,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 23,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 5:00 AM – 11:00 PM",
+          "Tuesday: 5:00 AM – 11:00 PM",
+          "Wednesday: 5:00 AM – 11:00 PM",
+          "Thursday: 5:00 AM – 11:00 PM",
+          "Friday: 5:00 AM – 11:00 PM",
+          "Saturday: 5:00 AM – 11:00 PM",
+          "Sunday: 5:00 AM – 11:00 PM"
+        ],
+        "nextCloseTime": "2025-12-06T07:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJCxc_PGPN6YARYwZn3pwPyjw",
+      "id": "ChIJCxc_PGPN6YARYwZn3pwPyjw",
+      "name": "R+Q Kitchen",
+      "address": "1024 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3945649,
+        "longitude": -118.925145
+      },
+      "rating": 4.9,
+      "user_ratings_total": 57,
+      "phone": "(805) 524-2319",
+      "types": [
+        "barbecue_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Closed",
+          "Tuesday: 8:00 AM – 3:00 PM",
+          "Wednesday: 8:00 AM – 3:00 PM",
+          "Thursday: 8:00 AM – 3:00 PM",
+          "Friday: 8:00 AM – 3:00 PM",
+          "Saturday: 8:00 AM – 3:00 PM",
+          "Sunday: 8:00 AM – 3:00 PM"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJUbBvOK3N6YARSj5H5ioba6g",
+      "id": "ChIJUbBvOK3N6YARSj5H5ioba6g",
+      "name": "Ameci Pizza & Pasta",
+      "address": "151 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.399102000000006,
+        "longitude": -118.90551099999999
+      },
+      "rating": 4.5,
+      "user_ratings_total": 218,
+      "phone": "(805) 524-3500",
+      "website": "http://www.amecipizzapastafillmore.com/?utm_source=gbp",
+      "types": [
+        "pizza_restaurant",
+        "meal_delivery",
+        "meal_takeaway",
+        "food_delivery",
+        "italian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 20,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 20,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 20,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 20,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 20,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 11,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 21,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 11:00 AM – 8:30 PM",
+          "Tuesday: 11:00 AM – 8:30 PM",
+          "Wednesday: 11:00 AM – 8:30 PM",
+          "Thursday: 11:00 AM – 8:30 PM",
+          "Friday: 11:00 AM – 9:00 PM",
+          "Saturday: 11:00 AM – 9:00 PM",
+          "Sunday: 11:00 AM – 8:30 PM"
+        ],
+        "nextOpenTime": "2025-12-05T19:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJhwXJPFvM6YARZGYT728GJ4A",
+      "id": "ChIJhwXJPFvM6YARZGYT728GJ4A",
+      "name": "Dyer Jeff J MD",
+      "address": "828 Ventura St # 100, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3953792,
+        "longitude": -118.92129869999998
+      },
+      "phone": "(805) 524-2000",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJq4K-rE_M6YARz_epCj2q3Is",
+      "id": "ChIJq4K-rE_M6YARz_epCj2q3Is",
+      "name": "Fillmore Chiropractic Center",
+      "address": "540 Sespe Ave # 1, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4002024,
+        "longitude": -118.9150607
+      },
+      "rating": 5,
+      "user_ratings_total": 3,
+      "phone": "(805) 524-3755",
+      "types": [
+        "chiropractor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJT4_K_FHM6YAR6jopHWwDW-U",
+      "id": "ChIJT4_K_FHM6YAR6jopHWwDW-U",
+      "name": "Diamond Realty",
+      "address": "316 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3992936,
+        "longitude": -118.9133796
+      },
+      "rating": 4.6,
+      "user_ratings_total": 29,
+      "phone": "(805) 524-2121",
+      "website": "http://www.diamondrealtyteam.com/",
+      "types": [
+        "real_estate_agency",
+        "finance",
+        "consultant",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 10,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 5:00 PM",
+          "Tuesday: 10:00 AM – 5:00 PM",
+          "Wednesday: 10:00 AM – 5:00 PM",
+          "Thursday: 10:00 AM – 5:00 PM",
+          "Friday: 10:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJPRMSTlvM6YAR7hJ1dYx62BY",
+      "id": "ChIJPRMSTlvM6YAR7hJ1dYx62BY",
+      "name": "7-Eleven",
+      "address": "903 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3960746,
+        "longitude": -118.92292059999998
+      },
+      "rating": 3.5,
+      "user_ratings_total": 27,
+      "phone": "(805) 524-8562",
+      "website": "https://www.7-eleven.com/locations/ca/fillmore/903-ventura-street-33513?utm_source=G&utm_medium=local&utm_campaign=google-local",
+      "types": [
+        "convenience_store",
+        "pizza_restaurant",
+        "coffee_shop",
+        "liquor_store",
+        "cafe",
+        "restaurant",
+        "point_of_interest",
+        "food_store",
+        "food",
+        "store",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 5,
+              "hour": 0,
+              "minute": 0,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 59,
+              "truncated": true,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: Open 24 hours",
+          "Tuesday: Open 24 hours",
+          "Wednesday: Open 24 hours",
+          "Thursday: Open 24 hours",
+          "Friday: Open 24 hours",
+          "Saturday: Open 24 hours",
+          "Sunday: Open 24 hours"
+        ]
+      }
+    },
+    {
+      "place_id": "ChIJAX4pZ07M6YARJkM0SxjBO8k",
+      "id": "ChIJAX4pZ07M6YARJkM0SxjBO8k",
+      "name": "Dr. G. Sanchez, DDS",
+      "address": "364 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4005984,
+        "longitude": -118.91344550000001
+      },
+      "rating": 3,
+      "user_ratings_total": 2,
+      "phone": "(805) 524-4448",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 6:00 PM",
+          "Tuesday: 9:00 AM – 6:00 PM",
+          "Wednesday: 9:00 AM – 6:00 PM",
+          "Thursday: 9:00 AM – 6:00 PM",
+          "Friday: 9:00 AM – 6:00 PM",
+          "Saturday: 9:00 AM – 2:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJXxukW07M6YARQtF2lOGi5f8",
+      "id": "ChIJXxukW07M6YARQtF2lOGi5f8",
+      "name": "Nandinidevi Ramaswamy",
+      "address": "355 Central Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4002878,
+        "longitude": -118.9140401
+      },
+      "phone": "(805) 524-4926",
+      "website": "https://clinicas.org/content/nandinidevi-ramaswamy-md",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJgV91JFvM6YARGlz-MHA_lsk",
+      "id": "ChIJgV91JFvM6YARGlz-MHA_lsk",
+      "name": "Dr. Lawrence W. Chespak",
+      "address": "828 Ventura St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3953792,
+        "longitude": -118.92129860000001
+      },
+      "phone": "(805) 524-8604",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJr0aYY0zM6YARCxgM7yRrodM",
+      "id": "ChIJr0aYY0zM6YARCxgM7yRrodM",
+      "name": "San Cayetano Elementary School",
+      "address": "514 Mountain View St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4035029,
+        "longitude": -118.9090142
+      },
+      "phone": "(805) 524-6040",
+      "website": "http://www.fillmoreusd.org/",
+      "types": [
+        "primary_school",
+        "school",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJobNM5E7M6YARUTgf4etRis8",
+      "id": "ChIJobNM5E7M6YARUTgf4etRis8",
+      "name": "Grace U Beer DDS",
+      "address": "512 Kensington Dr, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4014952,
+        "longitude": -118.91450990000001
+      },
+      "rating": 4,
+      "user_ratings_total": 4,
+      "phone": "(805) 524-3966",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJhY00B0_M6YARrun1UnSf2mw",
+      "id": "ChIJhY00B0_M6YARrun1UnSf2mw",
+      "name": "Pacific Professionals Inc",
+      "address": "545 Sespe Ave, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.4006866,
+        "longitude": -118.9154587
+      },
+      "rating": 3.9,
+      "user_ratings_total": 11,
+      "phone": "(805) 524-3195",
+      "website": "https://pacificproinc.com/",
+      "types": [
+        "consultant",
+        "veterinary_care",
+        "finance",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 9:00 AM – 6:00 PM",
+          "Tuesday: 9:00 AM – 6:00 PM",
+          "Wednesday: 9:00 AM – 6:00 PM",
+          "Thursday: 9:00 AM – 6:00 PM",
+          "Friday: 9:00 AM – 6:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T02:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJzVjlfEXM6YAR9YcPq1LtzXk",
+      "id": "ChIJzVjlfEXM6YAR9YcPq1LtzXk",
+      "name": "Mccray Dermatology",
+      "address": "Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.3991639,
+        "longitude": -118.91815400000002
+      },
+      "phone": "(805) 524-7800",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJ30pwNcLN6YARlpxfhhVekVs",
+      "id": "ChIJ30pwNcLN6YARlpxfhhVekVs",
+      "name": "Dr. liana M. Cristiano, DDS",
+      "address": "620 Clay St, Fillmore, CA 93015, USA",
+      "location": {
+        "latitude": 34.405622900000004,
+        "longitude": -118.9108976
+      },
+      "phone": "(302) 754-8569",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    }
+  ]
+}

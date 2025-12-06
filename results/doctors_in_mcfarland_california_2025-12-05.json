@@ -1,0 +1,2817 @@
+{
+  "search_query": "Doctors in McFarland, California",
+  "search_date": "2025-12-05T18:56:44.485Z",
+  "total_results": 23,
+  "results": [
+    {
+      "place_id": "ChIJx2UNz3_w6oARs6vVArffoHA",
+      "id": "ChIJx2UNz3_w6oARs6vVArffoHA",
+      "name": "Clinica Sierra Vista - McFarland Community Health Center",
+      "address": "217 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.677896499999996,
+        "longitude": -119.22974210000001
+      },
+      "rating": 1.7,
+      "user_ratings_total": 16,
+      "phone": "(833) 678-2781",
+      "website": "https://www.clinicasierravista.org/?utm_source=LOCAL&utm_medium=organic&utm_campaign=GMB",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:30 PM",
+          "Tuesday: 8:30 AM – 5:30 PM",
+          "Wednesday: 8:30 AM – 5:30 PM",
+          "Thursday: 8:30 AM – 5:30 PM",
+          "Friday: 8:30 AM – 5:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJUSISu3jw6oAR05uMU9yOq1I",
+      "id": "ChIJUSISu3jw6oAR05uMU9yOq1I",
+      "name": "Singh Medical Clinic DOT",
+      "address": "733 3rd St, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6825756,
+        "longitude": -119.2312405
+      },
+      "rating": 4,
+      "user_ratings_total": 13,
+      "phone": "(661) 827-1033",
+      "website": "https://sites.google.com/singhmeds.com/singh-medical-clinics/home",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJM0ssTGT76oARZLqWeFtEGwQ",
+      "id": "ChIJM0ssTGT76oARZLqWeFtEGwQ",
+      "name": "Peridot Health Medical Clinic",
+      "address": "221 Elmo Hwy Suite 300, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6885498,
+        "longitude": -119.23290039999999
+      },
+      "rating": 5,
+      "user_ratings_total": 2,
+      "phone": "(661) 927-7020",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ-9QnIQDx6oARM23s2Y81zwM",
+      "id": "ChIJ-9QnIQDx6oARM23s2Y81zwM",
+      "name": "Premier Valley Medical Group - McFarland",
+      "address": "145 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6778032,
+        "longitude": -119.2290123
+      },
+      "phone": "(661) 310-1002",
+      "website": "https://www.premiermedicalgp.com/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJa6_eZw_76oARVw79xc5OPj0",
+      "id": "ChIJa6_eZw_76oARVw79xc5OPj0",
+      "name": "Elmo Pediatrics & Family Walk-in Clinic",
+      "address": "221 Elmo Hwy Suite 100, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6885498,
+        "longitude": -119.23290039999999
+      },
+      "rating": 5,
+      "user_ratings_total": 2,
+      "phone": "(661) 720-1883",
+      "website": "https://shafterpediatrics.com/contact.html",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 15,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: 9:00 AM – 3:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJZ43M329w7ocRsxZPkm4pbgI",
+      "id": "ChIJZ43M329w7ocRsxZPkm4pbgI",
+      "name": "McFarland Clinic - Family Medicine East Office",
+      "address": "1018 Duff Ave, Ames, IA 50010, USA",
+      "location": {
+        "latitude": 42.031827199999995,
+        "longitude": -93.610224
+      },
+      "rating": 4.8,
+      "user_ratings_total": 87,
+      "phone": "(515) 239-4400",
+      "website": "https://www.mcfarlandclinic.com/?utm_medium=organic&utm_source=google+my+business&utm_campaign=mcf_ames_familymedicineeast",
+      "types": [
+        "medical_lab",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJVVUFu3jw6oARHnWzNN3-i2Q",
+      "id": "ChIJVVUFu3jw6oARHnWzNN3-i2Q",
+      "name": "Dr. Manbir Singh",
+      "address": "733 3rd St, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6825506,
+        "longitude": -119.23121339999999
+      },
+      "rating": 3.7,
+      "user_ratings_total": 3,
+      "phone": "(661) 792-3097",
+      "website": "https://doctors.adventisthealth.org/provider/Manbir+Singh/1466086",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJG-C2vWBlw4ARvNOURJ6Q7V8",
+      "id": "ChIJG-C2vWBlw4ARvNOURJ6Q7V8",
+      "name": "Dr. Nicole Mcfarland, D.O- Victor Valley Family Clinic",
+      "address": "15237 Eleventh St SUITE C, Victorville, CA 92395, USA",
+      "location": {
+        "latitude": 34.5280579,
+        "longitude": -117.2919338
+      },
+      "rating": 2.5,
+      "user_ratings_total": 8,
+      "phone": "(760) 493-9300",
+      "website": "https://www.victorvalleyfamilyclinic.com/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJx2UNz3_w6oAR9yQDElz2W8I",
+      "id": "ChIJx2UNz3_w6oAR9yQDElz2W8I",
+      "name": "Dr. Tamas S. Kocsis, MD",
+      "address": "217 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6778665,
+        "longitude": -119.2297225
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(661) 792-3038",
+      "website": "http://www.clinicasierravista.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJFavmXGVw7ocRHWcUnMyOidA",
+      "id": "ChIJFavmXGVw7ocRHWcUnMyOidA",
+      "name": "McFarland Clinic - 1215 Duff Avenue Office",
+      "address": "1215 Duff Ave, Ames, IA 50010, USA",
+      "location": {
+        "latitude": 42.033803999999996,
+        "longitude": -93.6122862
+      },
+      "rating": 4.5,
+      "user_ratings_total": 552,
+      "phone": "(515) 239-4400",
+      "website": "https://www.mcfarlandclinic.com/?utm_medium=organic&utm_source=google+my+business&utm_campaign=mcf_ames_1215duff-main",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: 8:00 AM – 12:00 PM",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJx2UNz3_w6oAR45UinZyXgpo",
+      "id": "ChIJx2UNz3_w6oAR45UinZyXgpo",
+      "name": "Amazona Carlo P MD",
+      "address": "217 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.67779410000001,
+        "longitude": -119.2297117
+      },
+      "rating": 5,
+      "user_ratings_total": 2,
+      "phone": "(661) 792-3038",
+      "website": "http://www.clinicasierravista.org/",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJcdO9V0Jx7ocRrjXk6yeYF4I",
+      "id": "ChIJcdO9V0Jx7ocRrjXk6yeYF4I",
+      "name": "McFarland Clinic Adult Medicine",
+      "address": "1215 Duff Ave, Ames, IA 50010, USA",
+      "location": {
+        "latitude": 42.033656099999995,
+        "longitude": -93.61201919999999
+      },
+      "rating": 4.9,
+      "user_ratings_total": 15,
+      "phone": "(515) 239-4400",
+      "website": "https://www.mcfarlandclinic.com/specialties/adult-medicine?utm_medium=organic&utm_source=google+my+business&utm_campaign=mcf_ames_1215duff-adultmedicine",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJkfz0asln7ocRiheMBmtHHCg",
+      "id": "ChIJkfz0asln7ocRiheMBmtHHCg",
+      "name": "McFarland Clinic - Nevada Main Office",
+      "address": "230 S 6th St, Nevada, IA 50201, USA",
+      "location": {
+        "latitude": 42.0102198,
+        "longitude": -93.45373699999999
+      },
+      "rating": 5,
+      "user_ratings_total": 110,
+      "phone": "(515) 382-5471",
+      "website": "https://www.mcfarlandclinic.com/?utm_medium=organic&utm_source=google+my+business&utm_campaign=mcf_nevada_main",
+      "types": [
+        "medical_lab",
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJx2UNz3_w6oARergDHVut5i8",
+      "id": "ChIJx2UNz3_w6oARergDHVut5i8",
+      "name": "Dr. Maria L. Ferrer, MD",
+      "address": "217 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.67779410000001,
+        "longitude": -119.2297117
+      },
+      "phone": "(661) 792-3038",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 30,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:30 AM – 5:30 PM",
+          "Tuesday: 8:30 AM – 5:30 PM",
+          "Wednesday: 8:30 AM – 5:30 PM",
+          "Thursday: 8:30 AM – 5:30 PM",
+          "Friday: 8:30 AM – 5:30 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T01:30:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJT1TKEdrx6oARjlXohePv-BA",
+      "id": "ChIJT1TKEdrx6oARjlXohePv-BA",
+      "name": "Community Health Centers of America",
+      "address": "733 3rd St, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.682598999999996,
+        "longitude": -119.2312384
+      },
+      "rating": 1.5,
+      "user_ratings_total": 2,
+      "phone": "(661) 792-3097",
+      "website": "https://www.chcahealth.org/",
+      "types": [
+        "hospital",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 9,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 18,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 12,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 13,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 12:00 PM",
+          "Tuesday: 1:00 – 5:00 PM",
+          "Wednesday: 9:00 AM – 1:00 PM, 2:00 – 6:00 PM",
+          "Thursday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Friday: 8:00 AM – 12:00 PM, 1:00 – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T20:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJS1RJOnN8u1IRezcrvhELKrQ",
+      "id": "ChIJS1RJOnN8u1IRezcrvhELKrQ",
+      "name": "DG Market",
+      "address": "520 W Perkins Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.682235299999995,
+        "longitude": -119.23489339999999
+      },
+      "rating": 4.1,
+      "user_ratings_total": 227,
+      "phone": "(661) 458-8280",
+      "website": "https://www.dollargeneral.com/store-directory/ca/mcfarland/13243",
+      "types": [
+        "grocery_store",
+        "convenience_store",
+        "discount_store",
+        "gift_shop",
+        "market",
+        "drugstore",
+        "food_store",
+        "food",
+        "health",
+        "point_of_interest",
+        "home_goods_store",
+        "store",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            },
+            "close": {
+              "day": 0,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 7
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 22,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 7:00 AM – 10:00 PM",
+          "Tuesday: 7:00 AM – 10:00 PM",
+          "Wednesday: 7:00 AM – 10:00 PM",
+          "Thursday: 7:00 AM – 10:00 PM",
+          "Friday: 7:00 AM – 10:00 PM",
+          "Saturday: 7:00 AM – 10:00 PM",
+          "Sunday: 7:00 AM – 10:00 PM"
+        ],
+        "nextCloseTime": "2025-12-06T06:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJG4F_8Vhx7ocR2MXUFgAfFio",
+      "id": "ChIJG4F_8Vhx7ocR2MXUFgAfFio",
+      "name": "McFarland Clinic - North Ames Office",
+      "address": "3815 Stange Rd, Ames, IA 50010, USA",
+      "location": {
+        "latitude": 42.0580309,
+        "longitude": -93.6465946
+      },
+      "rating": 4.8,
+      "user_ratings_total": 113,
+      "phone": "(515) 956-4050",
+      "website": "https://www.mcfarlandclinic.com/?utm_medium=organic&utm_source=google+my+business&utm_campaign=mcf_ames_north",
+      "types": [
+        "medical_lab",
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJP5wFgW9w7ocR91Y6DLv23Pg",
+      "id": "ChIJP5wFgW9w7ocR91Y6DLv23Pg",
+      "name": "McFarland Clinic - Medical Arts Building Office",
+      "address": "1015 Duff Ave, Ames, IA 50010, USA",
+      "location": {
+        "latitude": 42.031622999999996,
+        "longitude": -93.61106300000002
+      },
+      "rating": 4.6,
+      "user_ratings_total": 133,
+      "phone": "(515) 239-4400",
+      "website": "https://www.mcfarlandclinic.com/?utm_medium=organic&utm_source=google+my+business&utm_campaign=mcf_ames_medicalarts",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: 8:00 AM – 5:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-05T23:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJHStDRYD66oAR5JiYpVI6VLE",
+      "id": "ChIJHStDRYD66oAR5JiYpVI6VLE",
+      "name": "Family Dentistry",
+      "address": "501 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6777769,
+        "longitude": -119.23408069999999
+      },
+      "rating": 4.9,
+      "user_ratings_total": 10,
+      "phone": "(661) 792-3028",
+      "types": [
+        "dentist",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJR9_RPR7x6oARYMigT2pG6H0",
+      "id": "ChIJR9_RPR7x6oARYMigT2pG6H0",
+      "name": "Esmeralda Garza RDHAP",
+      "address": "121 W Kern Ave, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6777776,
+        "longitude": -119.22870579999999
+      },
+      "rating": 5,
+      "user_ratings_total": 39,
+      "phone": "(661) 808-0576",
+      "website": "https://esmeraldagarzardhap.com/?utm_source=google-gmb-maps&utm_medium=gmb-website-button&utm_campaign=locl.io&utm_content=f89fa597-e670-40d0-8e87-a38fe1734901",
+      "types": [
+        "dental_clinic",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 14,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 19,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 7,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            },
+            "close": {
+              "day": 6,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 6
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 7:00 PM",
+          "Tuesday: 2:00 – 7:00 PM",
+          "Wednesday: 2:00 – 7:00 PM",
+          "Thursday: 7:00 AM – 5:00 PM",
+          "Friday: 7:00 AM – 5:00 PM",
+          "Saturday: 7:00 AM – 5:00 PM",
+          "Sunday: Closed"
+        ],
+        "specialDays": [
+          {
+            "date": {
+              "year": 2025,
+              "month": 12,
+              "day": 7
+            }
+          },
+          {
+            "date": {
+              "year": 2025,
+              "month": 12,
+              "day": 9
+            }
+          },
+          {
+            "date": {
+              "year": 2025,
+              "month": 12,
+              "day": 10
+            }
+          },
+          {
+            "date": {
+              "year": 2025,
+              "month": 12,
+              "day": 11
+            }
+          }
+        ],
+        "nextCloseTime": "2025-12-06T01:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJI9_GL7x_24ARrfHLvamzqq8",
+      "id": "ChIJI9_GL7x_24ARrfHLvamzqq8",
+      "name": "Dr. Kimberly McFarland - Vein Treatment Clinic",
+      "address": "27290 Madison Ave Suite 102, Temecula, CA 92590, USA",
+      "location": {
+        "latitude": 33.525345,
+        "longitude": -117.16603730000001
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(951) 410-8822",
+      "website": "https://www.veintreatmentclinic.com/doctor/dr-kimberly-mcfarland/?utm_source=google&utm_medium=gmb&utm_campaign=gmb+mcfarland_temecula",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            },
+            "close": {
+              "day": 5,
+              "hour": 16,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 5
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 4:00 PM",
+          "Tuesday: 8:00 AM – 4:00 PM",
+          "Wednesday: 8:00 AM – 4:00 PM",
+          "Thursday: 8:00 AM – 4:00 PM",
+          "Friday: 8:00 AM – 4:00 PM",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextCloseTime": "2025-12-06T00:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJ04_lY3Hi24ARZzYLE81N85o",
+      "id": "ChIJ04_lY3Hi24ARZzYLE81N85o",
+      "name": "NATHAN MCFARLAND",
+      "address": "10039 Vine St, Lakeside, CA 920403120, USA",
+      "location": {
+        "latitude": 32.8610948,
+        "longitude": -116.92078559999999
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(619) 390-9975",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    },
+    {
+      "place_id": "ChIJUSISu3jw6oARVf01a1j4D3U",
+      "id": "ChIJUSISu3jw6oARVf01a1j4D3U",
+      "name": "Chung K. Li, PA",
+      "address": "733 3rd St, McFarland, CA 93250, USA",
+      "location": {
+        "latitude": 35.6825506,
+        "longitude": -119.23121339999999
+      },
+      "phone": "(661) 792-3097",
+      "types": [
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    }
+  ]
+}

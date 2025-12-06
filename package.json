@@ -1,0 +1,32 @@
+{
+  "name": "google-places-api-plumbers-search",
+  "version": "2.0.0",
+  "description": "Express API server for searching businesses using Google Places API",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "node server.js",
+    "search": "node searchPlumbers.js"
+  },
+  "keywords": [
+    "google-places-api",
+    "express",
+    "api",
+    "places"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "multer": "^2.0.2",
+    "xml2js": "^0.6.2"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^21.11.0"
+  }
+}

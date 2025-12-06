@@ -1,0 +1,153 @@
+{
+  "search_query": "Doctors in Loyalton, California",
+  "search_date": "2025-12-05T18:52:25.111Z",
+  "total_results": 2,
+  "results": [
+    {
+      "place_id": "ChIJ63_4pTEBnIARb_U9a5R8kQU",
+      "id": "ChIJ63_4pTEBnIARb_U9a5R8kQU",
+      "name": "Eastern Plumas Health Care",
+      "address": "701 Main St, Loyalton, CA 96118, USA",
+      "location": {
+        "latitude": 39.6760101,
+        "longitude": -120.2415781
+      },
+      "rating": 4.4,
+      "user_ratings_total": 5,
+      "phone": "(530) 993-1231",
+      "website": "http://www.ephc.org/",
+      "types": [
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL",
+      "opening_hours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            },
+            "close": {
+              "day": 1,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 8
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            },
+            "close": {
+              "day": 2,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 9
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            },
+            "close": {
+              "day": 3,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 10
+              }
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            },
+            "close": {
+              "day": 4,
+              "hour": 17,
+              "minute": 0,
+              "date": {
+                "year": 2025,
+                "month": 12,
+                "day": 11
+              }
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 5:00 PM",
+          "Tuesday: 8:00 AM – 5:00 PM",
+          "Wednesday: 8:00 AM – 5:00 PM",
+          "Thursday: 8:00 AM – 5:00 PM",
+          "Friday: Closed",
+          "Saturday: Closed",
+          "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-12-08T16:00:00Z"
+      }
+    },
+    {
+      "place_id": "ChIJM4fqSC8BnIARIOgarjA05S8",
+      "id": "ChIJM4fqSC8BnIARIOgarjA05S8",
+      "name": "Sierra County Public Health",
+      "address": "202 Front St, Loyalton, CA 96118, USA",
+      "location": {
+        "latitude": 39.67438800000001,
+        "longitude": -120.240907
+      },
+      "rating": 5,
+      "user_ratings_total": 1,
+      "phone": "(530) 993-6700",
+      "website": "https://sierracounty.ca.gov/269/Public-Health",
+      "types": [
+        "local_government_office",
+        "government_office",
+        "doctor",
+        "health",
+        "point_of_interest",
+        "establishment"
+      ],
+      "business_status": "OPERATIONAL"
+    }
+  ]
+}
